@@ -1,0 +1,39 @@
+{
+  "name": "depersonalization-narrative",
+  "version": "1.0.0",
+  "description": "人格解体模组叙事设计系统——从概念到剧情的完整叙事设计流程",
+  "based_on": "tianming-skill-main v2.0.0",
+  "subcommands": [
+    {"name": "概念", "command": "模组：概念", "description": "设计模组核心概念、母题、场景分布"},
+    {"name": "结构", "command": "模组：结构", "description": "生成场景结构总览"},
+    {"name": "大纲", "command": "模组：大纲", "description": "生成详细场景大纲"},
+    {"name": "草稿", "command": "模组：草稿", "description": "生成场景骨架草稿"},
+    {"name": "剧情", "command": "模组：剧情", "description": "渲染完整场景剧情文本"},
+    {"name": "体检", "command": "模组：体检", "description": "全面扫描生成健康报告"},
+    {"name": "存档", "command": "模组：存档", "description": "更新知识库"}
+  ],
+  "knowledge_base": {
+    "dynamic_core": "模组蓝图.md",
+    "static_foundations": [
+      "设定集.md",
+      "NPC档案.md",
+      "事件时间线.md",
+      "文风样本.md"
+    ]
+  },
+  "companion_skills": [
+    "depersonalization-module",
+    "depersonalization-plugin"
+  ],
+  "independent_from": ["mingyuan-skill"],
+  "design_paradigms": [
+    "箱庭式场景设计",
+    "线索链驱动",
+    "玩家视角优先",
+    "第二人称默认+参数化",
+    "分支差分+面向过去选项",
+    "主角留白",
+    "冲突值量化",
+    "AI指纹黑名单"
+  ]
+}

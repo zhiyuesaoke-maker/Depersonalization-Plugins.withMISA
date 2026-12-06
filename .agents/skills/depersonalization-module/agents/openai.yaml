@@ -1,0 +1,7 @@
+interface:
+  display_name: "人格解体机制与平衡"
+  short_description: "按目标模组强度画像设计可落地的机制、数值、资源与战斗"
+  default_prompt: "使用 $depersonalization-module 分析目标模组的强度画像，并设计与其进程相容的机制和数值方案。"
+
+policy:
+  allow_implicit_invocation: true

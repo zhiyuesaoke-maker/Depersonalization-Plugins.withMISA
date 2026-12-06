@@ -1,0 +1,62 @@
+{
+  "name": "明渊",
+  "slug": "mingyuan",
+  "display_name": "明渊（ChaosKGYR）",
+  "type": "mod_creator",
+  "subtype": "depersonalization_cothulhu",
+  "created_at": "2026-06-27T00:00:00Z",
+  "updated_at": "2026-06-27T00:00:00Z",
+  "version": "v1",
+  "profile": {
+    "creative_workshop_id": "ChaosKGYR",
+    "platform": "Steam Workshop - Depersonalization",
+    "genre": "克苏鲁TRPG模组",
+    "published_mods": 3
+  },
+  "source_context": {
+    "domain": "game_mod_creation",
+    "game": "Depersonalization（人格解体）",
+    "relationship_to_user": "community_member",
+    "is_real_person": true,
+    "is_public_figure": false
+  },
+  "classification": {
+    "gallery_category": "ModCreator",
+    "tags": ["cothulhu", "trpg", "narrative-design", "steam-punk", "cyber-punk", "belle-epoque"],
+    "language": "zh-CN"
+  },
+  "tags": {
+    "creative_dna": ["叙事体导语", "戏剧化框架", "推理感线索", "表演式NPC", "机制叙事化", "世界观融合", "黑色幽默", "原创术语扩展"],
+    "voice_parts": ["历史叙事", "黑色独白", "文学散文"]
+  },
+  "knowledge_sources": [
+    "明渊mod合集/3088046159 — 赫尔墨斯之秘",
+    "明渊mod合集/3252047536 — 逆转召唤",
+    "明渊mod合集/3385666013 — 吹哨人",
+    "明渊mod合集/（非明渊)官方模组_万物归一者 — 对照基准"
+  ],
+  "published_mods": [
+    {
+      "id": "3088046159",
+      "name": "赫尔墨斯之秘",
+      "voice_part": "历史叙事",
+      "aesthetic": "蒸汽朋克+克苏鲁",
+      "scale": "小型（12房间）"
+    },
+    {
+      "id": "3252047536",
+      "name": "逆转召唤",
+      "voice_part": "黑色独白",
+      "aesthetic": "赛博朋克+克苏鲁",
+      "scale": "大型（45+房间）"
+    },
+    {
+      "id": "3385666013",
+      "name": "吹哨人",
+      "voice_part": "文学散文",
+      "aesthetic": "美好年代+克苏鲁",
+      "scale": "中型（8房间+战斗场景）"
+    }
+  ],
+  "corrections_count": 0
+}

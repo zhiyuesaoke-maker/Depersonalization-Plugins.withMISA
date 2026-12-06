@@ -1,0 +1,7 @@
+interface:
+  display_name: "CoC 模组设计"
+  short_description: "用四状态模型设计可推理、会运转且可主持的 CoC 模组"
+  default_prompt: "使用 $coc-scenario-design 先判断我的点子处于哪个阶段，再生成最小充分的 CoC 模组设计产物。"
+
+policy:
+  allow_implicit_invocation: true
