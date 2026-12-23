@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>netstandard2.1</TargetFramework>
+<Version>0.13.0</Version>
+<LangVersion>latest</LangVersion>
+<EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+<GameRoot Condition="'$(GameRoot)'==''">$(MSBuildThisFileDirectory)..\..\..\喵法源代码\反编译源码_最新</GameRoot>
+</PropertyGroup>
+<ItemGroup>
+<Compile Include="Core/*.cs;Game/*.cs"/>
+<None Update="mod.json" CopyToOutputDirectory="PreserveNewest"/>
+<Reference Include="$(GameRoot)/热更新目录/Project.*.dll;$(GameRoot)/UnityEngine*.dll;$(GameRoot)/Unity.TextMeshPro.dll;$(GameRoot)/Unity.Netcode.Runtime.dll;$(GameRoot)/Unity.Collections.dll;$(GameRoot)/Project.Plugins.dll;$(GameRoot)/MemoryPack.Core.dll;$(GameRoot)/com.rlabrecque.steamworks.net.dll;$(GameRoot)/Sirenix.*.dll;$(GameRoot)/StandaloneFileBrowser.dll;$(GameRoot)/UniTask.dll" Private="false"/>
+</ItemGroup>
+<Target Name="CheckGame" BeforeTargets="PrepareForBuild">
+<Error Condition="!Exists('$(GameRoot)/热更新目录/Project.Scripts.Runtime.dll') Or !Exists('$(GameRoot)/UnityEngine.CoreModule.dll')" Text="GameRoot=$(GameRoot) 缺少 热更新目录/Project.Scripts.Runtime.dll 或 UnityEngine.CoreModule.dll。请用 -p:GameRoot=绝对路径 指定同批引用根目录。"/>
+</Target>
+<PropertyGroup Condition="'$(PairBuild)'=='true'"><DefineConstants>$(DefineConstants);PAIR</DefineConstants><OutputPath>bin/Pair/$(Configuration)/</OutputPath></PropertyGroup>
+<Target Name="PairManifest" AfterTargets="Build" Condition="'$(PairBuild)'=='true'"><Copy SourceFiles="pair.json" DestinationFiles="$(TargetDir)mod.json"/></Target>
+<Import Project="References.targets"/>
+</Project>

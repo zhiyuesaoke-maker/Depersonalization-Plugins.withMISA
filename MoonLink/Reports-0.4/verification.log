@@ -1,0 +1,188 @@
+  Determining projects to restore...
+  Restored <workspace>/verify04/MoonLink/MoonLink.csproj (in 54 ms).
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was chosen because it was primary and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was not. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll]. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" []. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.Net.Http" that could not be resolved. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was chosen because it was primary and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was not. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll]. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" []. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/Project.Plugins.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+  MoonLink -> <workspace>/verify04/MoonLink/bin/Release/netstandard2.1/MoonLink.dll
+
+Build succeeded.
+
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was chosen because it was primary and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was not. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll]. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" []. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.Net.Http" that could not be resolved. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was chosen because it was primary and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was not. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll]. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" []. [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/Project.Plugins.dll". [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/verify04/MoonLink/MoonLink.csproj]
+    2 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.51
+PASS 1 migration
+PASS 2 atomic roundtrip
+PASS 3 backup
+PASS 4 temporary
+PASS 5 local
+PASS 6 explicit save
+PASS 7 future version retained
+PASS 8 alias
+PASS 9 stack
+PASS 10 history
+PASS 11 PNG header
+PASS 12 pixel and byte limits
+PASS 13 PNG structural check
+PASS 14 local slot replace
+PASS 15 CRC/truncation/trailing bytes
+PASS 16 reject without replacement
+PASS 17 bounded slots
+PASS 18 channel
+PASS 19 room and hall
+PASS 20 notice and all
+PASS 21 focus guard
+PASS 22 clamp
+PASS 23 no automatic enumeration
+PASS 24 mock devices
+PASS 25 reset consent
+PASS 26 zoom maintains anchor
+PASS 27 center import
+PASS 28 aspect ratio
+PASS 29 right drag free
+PASS 30 image undo
+PASS 31 image redo
+PASS 32 cancel gesture
+PASS 33 home
+PASS 34 finite strokes
+PASS 35 segment split
+PASS 36 restore original stroke
+PASS 37 whole stroke leaves picture
+PASS 38 branch discards redo
+PASS 39 room cleanup clears undo
+PASS 40 host consent
+PASS 41 ordering owner and dedup
+PASS 42 version and size cap
+PASS 43 leave invalidates
+PASS 44 clipboard focus and permission
+PASS 45 PNG paste
+PASS 46 drop bounds contract
+PASS 47 native panel owns focus
+PASS 48 lost focus and QTE above board
+PASS 49 IME field busy capture
+PASS 50 E outside native scope
+PASS 51 network E limited to own deletion
+PASS 52 B selects game pen
+PASS 53 Space + left and middle
+PASS 54 paste and IME gate
+PASS 55 isolated draft A undo leaves B (simulation)
+PASS 56 simulation initial stroke
+PASS 57 simulation new room rejects stale room
+PASS 58 deny
+PASS 59 queue
+PASS 60 default deny
+PASS 61 excluded
+PASS 62 session/version
+PASS 63 hash
+PASS 64 cache/replay
+PASS 65 cancel
+PASS 66 128 kbps
+PASS 67 cycle bound
+PASS 68 no consent
+PASS 69 loopback
+PASS 70 always on
+PASS 71 mock only
+PASS 72 stop
+PLUGIN REFS netstandard@2.1.0.0 UnityEngine.CoreModule@0.0.0.0 Project.Scripts.Runtime@0.0.0.0 Unity.TextMeshPro@0.0.0.0 UnityEngine.UI@1.0.0.0 UnityEngine.IMGUIModule@0.0.0.0 UnityEngine.UIModule@0.0.0.0 Project.Data.Runtime@0.0.0.0 UnityEngine.ImageConversionModule@0.0.0.0 StandaloneFileBrowser@0.0.0.0 Project.Plugins@0.0.0.0 com.rlabrecque.steamworks.net@0.0.0.0
+PASS 73 no direct dependency on conflicted assemblies
+PASS 74 plugin wired to native tool calls
+PASS 75 no direct author, document or message injection
+PASS 76 manifest
+PASS 77 entry lifecycle metadata
+PASS 78 no bundled refs
+000302120515110D010502 000202120515110D0105 00030212051D0502 00020212051D05
+STATIC UIDrawPanel.<SendCompletedStrokeToClientsAsync>d__489 get_IsInNetworkWorld,AutoNetworkSyncMarkFieldDirty,AutoNetworkSyncMarkCollectionDirty,InvokeServerAddStroke
+STATIC DrawMgr.<InvokeServerAddStroke>d__25 get_IsInNetworkWorld,TryAppendSubmittedStroke,NetworkSyncMethod
+STATIC DrawMgr.<ServerAddStroke>d__26 TryAppendSubmittedStroke,AutoNetworkSyncDetectCollectionChanges,get_PlayerIds,AutoNetworkSyncMarkFieldDirty,AutoNetworkSyncMarkCollectionDirty
+GAME COPY System.IO.Compression 4.0.0.0 SHA256 F31C334C5D796AEC324BBED4B7F0E7C2C8025375946674DE4AD307B5A2CBD11B
+GAME COPY System.Net.Http 4.0.0.0 SHA256 5AB011C533CBA2294FCA0D97314AFB5D2B0FB81C8E992E347894D797D5D73931
+GAME REQUIRES System.IO.Compression 4.2.0.0
+GAME REQUIRES System.Net.Http 4.2.0.0
+PASS 79 native draw public API
+PASS 80 game panel metadata
+PASS 81 picker metadata
+PASS 82 static byte[] signature
+  Determining projects to restore...
+  Restored <workspace>/verify04/MoonLink/CheckCanvas/CheckCanvas.csproj (in 63 ms).
+  CheckCanvas -> <workspace>/verify04/MoonLink/CheckCanvas/bin/Release/netstandard2.1/CheckCanvas.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.19

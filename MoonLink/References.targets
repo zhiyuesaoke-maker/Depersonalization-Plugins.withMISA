@@ -1,0 +1,9 @@
+<Project>
+  <Target Name="MoonLinkResolved" AfterTargets="ResolveReferences" Condition="'$(ReferenceReport)'!=''">
+    <GetFileHash Files="@(ReferencePath)" Algorithm="SHA256">
+      <Output TaskParameter="Items" ItemName="_MoonRefs" />
+    </GetFileHash>
+    <WriteLinesToFile File="$(ReferenceReport)" Lines="Origin|Name|FusionName|SHA256" Overwrite="true" Encoding="UTF-8" />
+    <WriteLinesToFile File="$(ReferenceReport)" Lines="@(_MoonRefs->'%(ResolvedFrom)|%(Filename)%(Extension)|%(FusionName)|%(FileHash)')" Overwrite="false" Encoding="UTF-8" />
+  </Target>
+</Project>

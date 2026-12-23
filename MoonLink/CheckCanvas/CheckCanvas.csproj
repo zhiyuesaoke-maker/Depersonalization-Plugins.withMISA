@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion></PropertyGroup>
+<ItemGroup>
+<Compile Include="../Core/*.cs;../Game/Canvas.cs;../Game/WindowsPng.cs;../Game/WindowsDevices.cs;../Game/Layout.cs;../Game/Markers.cs;../Game/Toolbox.cs"/>
+<Reference Include="$(UnityRoot)/UnityEngine*.dll" Private="false"/>
+</ItemGroup>
+<Target Name="CheckUnity" BeforeTargets="PrepareForBuild">
+<Error Condition="!Exists('$(UnityRoot)/UnityEngine.CoreModule.dll')" Text="请指定 -p:UnityRoot=含 UnityEngine.CoreModule.dll 的目录"/>
+</Target>
+</Project>

@@ -1,0 +1,1149 @@
+8.0.408
+PASS 1 migration
+PASS 2 atomic roundtrip
+PASS 3 backup
+PASS 4 temporary
+PASS 5 local
+PASS 6 explicit save
+PASS 7 future version retained
+PASS 8 alias
+PASS 9 stack
+PASS 10 history
+PASS 11 PNG header
+PASS 12 pixel and byte limits
+PASS 13 PNG structural check
+PASS 14 local slot replace
+PASS 15 CRC/truncation/trailing bytes
+PASS 16 reject without replacement
+PASS 17 bounded slots
+PASS 18 channel
+PASS 19 room and hall
+PASS 20 notice and all
+PASS 21 focus guard
+PASS 22 clamp
+PASS 23 no automatic enumeration
+PASS 24 mock devices
+PASS 25 reset consent
+PASS 26 zoom maintains anchor
+PASS 27 center import
+PASS 28 aspect ratio
+PASS 29 right drag free
+PASS 30 image undo
+PASS 31 image redo
+PASS 32 cancel gesture
+PASS 33 home
+PASS 34 finite strokes
+PASS 35 segment split
+PASS 36 restore original stroke
+PASS 37 whole stroke leaves picture
+PASS 38 branch discards redo
+PASS 39 room cleanup clears undo
+PASS 40 host consent
+PASS 41 ordering owner and dedup
+PASS 42 version and size cap
+PASS 43 leave invalidates
+PASS 44 clipboard focus and permission
+PASS 45 PNG paste
+PASS 46 drop bounds contract
+PASS 47 native panel owns focus
+PASS 48 lost focus and QTE above board
+PASS 49 IME field busy capture
+PASS 50 E outside native scope
+PASS 51 network E limited to own deletion
+PASS 52 B selects game pen
+PASS 53 Space + left and middle
+PASS 54 paste and IME gate
+PASS 55 isolated draft A undo leaves B (simulation)
+PASS 56 simulation initial stroke
+PASS 57 simulation new room rejects stale room
+PASS 58 minimum interval 500ms
+PASS 59 maximum five
+PASS 60 expiration reopens slot
+PASS 61 room change
+PASS 62 no anonymous or roomless markers
+PASS 63 3-7 s range
+PASS 64 finite coordinates
+PASS 65 door marker
+PASS 66 identity change
+PASS 67 offscreen projection
+PASS 68 overlay and focus guards
+PASS 69 room and presence
+PASS 70 exclude duplicates and absent, limit four
+PASS 71 mock key registration
+PASS 72 no duplicate
+PASS 73 rebinding
+PASS 74 leave releases listener
+PASS 75 missing API
+PASS 76 original chime
+PASS 77 one second PCM
+PASS 78 duration size and rate
+PASS 79 reject stereo truncated trailing
+PASS 80 invalid audio preserves selected file
+PASS 81 network disabled
+PASS 82 profile roundtrip
+PASS 83 ordinary text
+PASS 84 IME conversion
+PASS 85 slash isolated
+PASS 86 empty name
+PASS 87 verb completion
+PASS 88 action completion
+PASS 89 argument completion
+PASS 90 ambiguous IDs
+PASS 91 no completion in body
+PASS 92 private failure msg
+PASS 93 private failure tell
+PASS 94 private failure t
+PASS 95 ID resolution
+PASS 96 malformed or stale
+PASS 97 only team UI
+PASS 98 addressed invite and join
+PASS 99 no ambiguous or trailing team action
+PASS 100 direction
+PASS 101 disabled operations
+PASS 102 monotonic TTL
+PASS 103 recipient and room
+PASS 104 cancel own
+PASS 105 throttle and duplicate
+PASS 106 one decision
+PASS 107 here direction
+PASS 108 reject
+PASS 109 expiry
+PASS 110 disconnect
+PASS 111 reserved slash after whitespace, exact Chinese prefix
+PASS 112 default deny and three grants
+PASS 113 official match and shared scope
+PASS 114 version and self
+PASS 115 intersection
+PASS 116 travel not granted
+PASS 117 target and authenticated identity
+PASS 118 room and generation
+PASS 119 size time and byte rate
+PASS 120 strict sequence and monotonic clock
+PASS 121 64 events per second
+PASS 122 closed epoch not reusable
+PASS 123 admitted travel request
+PASS 124 exit forgets request
+PASS 125 new scope here semantics
+PASS 126 local drop paths
+PASS 127 drop type and controls
+PASS 128 last portrait keyed by id
+PASS 129 no message before pair
+PASS 130 wrong connection and room
+PASS 131 challenge
+PASS 132 challenge echo
+PASS 133 mutual echo
+PASS 134 direct unicode
+PASS 135 third client and replay
+PASS 136 rate and text bounds
+PASS 137 frame limits
+PASS 138 finite pin
+PASS 139 task enum
+PASS 140 chain label
+PASS 141 pair timeout
+PASS 142 quoted recipient
+PASS 143 confirmed reply
+PASS 144 visible records
+PASS 145 bounded history
+PASS 146 turn edge
+PASS 147 task assignment
+PASS 148 task help
+PASS 149 map axes
+PASS 150 numeric export
+PASS 151 exit clear
+PASS 152 client to host authenticated
+PASS 153 direct envelope
+PASS 154 only Bob authenticates relayed Alice
+PASS 155 both legs deduplicate
+PASS 156 no unapproved peer or client authority
+PASS 157 reject reused destination and sender seats
+PASS 158 W to authenticated host
+PASS 159 host forwards only to bound seat
+PASS 160 Bob accepts
+PASS 161 recipient accepts once
+PASS 162 return receipt
+PASS 163 relay receipt
+PASS 164 one pending seat only
+PASS 165 timeout never claims success
+PASS 166 prior echoed nonce invalid on rejoin
+PASS 167 asset type bound to descriptor
+PASS 168 lost final asset ack without duplicate installation
+PASS 169 retransmission deadline
+PASS 170 image opt-in
+PASS 171 idempotent receipt
+PASS 172 out of order refused
+PASS 173 three chunks reconstruct verified PNG
+PASS 174 last ack retry no duplicate display
+PASS 175 canonical PCM chime transfer
+PASS 176 invalid hash
+PASS 177 synthetic audio length and consent
+PASS 178 red undo leaves blue
+PASS 179 redo RGB and invalid geometry
+PASS 180 white placeholder geometry
+PASS 181 one stream and last avatar
+PASS 182 host authenticates guest B
+PASS 183 destination ticket cannot target host
+PASS 184 B addresses C
+PASS 185 only C reads forwarded packet
+PASS 186 source seat verified
+PASS 187 duplicate and old connection dropped
+PASS 188 old media and message tickets invalid after rejoin
+PASS 189 counts only
+PASS 190 physical microphone filter
+PASS 191 system audio explicit hold only
+PASS 192 display label schema
+PASS 193 no markup, commands, multiline or oversized label
+PASS 194 buff ending audio automatic dependency
+PASS 195 board media requires three switches
+PASS 196 catalog lease host only
+PASS 197 bounded consent bits
+PASS 198 catalog withdrawal drops completion keys
+PASS 199 region gate V
+PASS 200 region gate P
+PASS 201 region gate I
+PASS 202 region gate N
+PASS 203 region gate J
+PASS 204 region gate D
+PASS 205 region gate Y
+PASS 206 region gate B
+PASS 207 region gate T
+PASS 208 region gate S
+PASS 209 session chat and global voice
+PASS 210 version hints host only
+PASS 211 global voice opt-in
+PASS 212 jitter startup with lost second frame
+PASS 213 drop old frames, discard stalled audio
+PASS 214 consented fastPeer peer restores bounded checkpoint
+PASS 215 no replay, denied or cross-area checkpoint
+PASS 216 S host-owned successor only
+PASS 217 reject gap and duplicate
+PASS 218 cursor repair and undo
+PASS 219 redo and white geometry
+PASS 220 late join state
+PASS 221 deleted picture cannot be resurrected by replay
+PASS 222 stamped board wire
+PASS 223 scope survives transport envelope
+PASS 224 speech reorder does not discard reliable traffic
+PASS 225 world generation isolation
+PASS 226 regional picture payload isolation
+PASS 227 directory default deny
+PASS 228 allowed static image and labels only
+PASS 229 typed resource delivery and descriptor binding
+PASS 230 reject path and protocol changes
+PASS 231 hard exclusion applies to real directory
+PASS 232 strategy offer bounds
+PASS 233 UGC root isolation
+PASS 234 exact source or evidenced cache
+PASS 235 bounded cyclic role dependencies
+PASS 236 five level maximum
+PASS 237 soft exclusion requires explicit request
+PASS 238 hard exclusion blocks manual request
+PASS 239 skill factory descriptor and slug
+PASS 240 unanimity requires every guest
+PASS 241 lease freshness and unique participants
+PASS 242 revocation
+PASS 243 no stale consent after rule change
+PASS 244 bounded timer request
+PASS 245 server status cannot be relayed by guest
+PASS 246 native team button target unique
+PASS 247 stable ID and timestamp
+PASS 248 no self request
+PASS 249 unknown timer disabled
+PASS 250 same history before / request / after
+PASS 251 avatar unaffected
+PASS 252 fade and reopen
+PASS 253 closed and wrong authority
+PASS 254 captain semantics
+PASS 255 per-ID single decision
+PASS 256 in flight remains locked
+PASS 257 native result updates in place
+PASS 258 timeout never revives
+PASS 259 original UI rejected
+PASS 260 identity mismatch invalidated
+PASS 261 travel recipient filter
+PASS 262 tpa projection, no action
+PASS 263 travel expiry
+PASS 264 tpahere projection
+PASS 265 bounded request history
+PASS 266 leave clears request history
+PASS 267 deny
+PASS 268 queue
+PASS 269 default deny
+PASS 270 excluded
+PASS 271 session/version
+PASS 272 hash
+PASS 273 cache/replay
+PASS 274 cancel
+PASS 275 128 kbps
+PASS 276 cycle bound
+PASS 277 no consent
+PASS 278 loopback
+PASS 279 always on
+PASS 280 mock only
+PASS 281 stop
+PairBuild=false
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was chosen because it was primary and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.Net.Http" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was chosen because it was primary and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/Project.Plugins.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+  MoonLink -> <workspace>/clean13/MoonLink/bin/Release/netstandard2.1/MoonLink.dll
+
+Build succeeded.
+
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was chosen because it was primary and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.Net.Http" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was chosen because it was primary and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/Project.Plugins.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+    2 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:05.13
+PASS 1 migration
+PASS 2 atomic roundtrip
+PASS 3 backup
+PASS 4 temporary
+PASS 5 local
+PASS 6 explicit save
+PASS 7 future version retained
+PASS 8 alias
+PASS 9 stack
+PASS 10 history
+PASS 11 PNG header
+PASS 12 pixel and byte limits
+PASS 13 PNG structural check
+PASS 14 local slot replace
+PASS 15 CRC/truncation/trailing bytes
+PASS 16 reject without replacement
+PASS 17 bounded slots
+PASS 18 channel
+PASS 19 room and hall
+PASS 20 notice and all
+PASS 21 focus guard
+PASS 22 clamp
+PASS 23 no automatic enumeration
+PASS 24 mock devices
+PASS 25 reset consent
+PASS 26 zoom maintains anchor
+PASS 27 center import
+PASS 28 aspect ratio
+PASS 29 right drag free
+PASS 30 image undo
+PASS 31 image redo
+PASS 32 cancel gesture
+PASS 33 home
+PASS 34 finite strokes
+PASS 35 segment split
+PASS 36 restore original stroke
+PASS 37 whole stroke leaves picture
+PASS 38 branch discards redo
+PASS 39 room cleanup clears undo
+PASS 40 host consent
+PASS 41 ordering owner and dedup
+PASS 42 version and size cap
+PASS 43 leave invalidates
+PASS 44 clipboard focus and permission
+PASS 45 PNG paste
+PASS 46 drop bounds contract
+PASS 47 native panel owns focus
+PASS 48 lost focus and QTE above board
+PASS 49 IME field busy capture
+PASS 50 E outside native scope
+PASS 51 network E limited to own deletion
+PASS 52 B selects game pen
+PASS 53 Space + left and middle
+PASS 54 paste and IME gate
+PASS 55 isolated draft A undo leaves B (simulation)
+PASS 56 simulation initial stroke
+PASS 57 simulation new room rejects stale room
+PASS 58 minimum interval 500ms
+PASS 59 maximum five
+PASS 60 expiration reopens slot
+PASS 61 room change
+PASS 62 no anonymous or roomless markers
+PASS 63 3-7 s range
+PASS 64 finite coordinates
+PASS 65 door marker
+PASS 66 identity change
+PASS 67 offscreen projection
+PASS 68 overlay and focus guards
+PASS 69 room and presence
+PASS 70 exclude duplicates and absent, limit four
+PASS 71 mock key registration
+PASS 72 no duplicate
+PASS 73 rebinding
+PASS 74 leave releases listener
+PASS 75 missing API
+PASS 76 original chime
+PASS 77 one second PCM
+PASS 78 duration size and rate
+PASS 79 reject stereo truncated trailing
+PASS 80 invalid audio preserves selected file
+PASS 81 network disabled
+PASS 82 profile roundtrip
+PASS 83 ordinary text
+PASS 84 IME conversion
+PASS 85 slash isolated
+PASS 86 empty name
+PASS 87 verb completion
+PASS 88 action completion
+PASS 89 argument completion
+PASS 90 ambiguous IDs
+PASS 91 no completion in body
+PASS 92 private failure msg
+PASS 93 private failure tell
+PASS 94 private failure t
+PASS 95 ID resolution
+PASS 96 malformed or stale
+PASS 97 only team UI
+PASS 98 addressed invite and join
+PASS 99 no ambiguous or trailing team action
+PASS 100 direction
+PASS 101 disabled operations
+PASS 102 monotonic TTL
+PASS 103 recipient and room
+PASS 104 cancel own
+PASS 105 throttle and duplicate
+PASS 106 one decision
+PASS 107 here direction
+PASS 108 reject
+PASS 109 expiry
+PASS 110 disconnect
+PASS 111 reserved slash after whitespace, exact Chinese prefix
+PASS 112 default deny and three grants
+PASS 113 official match and shared scope
+PASS 114 version and self
+PASS 115 intersection
+PASS 116 travel not granted
+PASS 117 target and authenticated identity
+PASS 118 room and generation
+PASS 119 size time and byte rate
+PASS 120 strict sequence and monotonic clock
+PASS 121 64 events per second
+PASS 122 closed epoch not reusable
+PASS 123 admitted travel request
+PASS 124 exit forgets request
+PASS 125 new scope here semantics
+PASS 126 local drop paths
+PASS 127 drop type and controls
+PASS 128 last portrait keyed by id
+PASS 129 no message before pair
+PASS 130 wrong connection and room
+PASS 131 challenge
+PASS 132 challenge echo
+PASS 133 mutual echo
+PASS 134 direct unicode
+PASS 135 third client and replay
+PASS 136 rate and text bounds
+PASS 137 frame limits
+PASS 138 finite pin
+PASS 139 task enum
+PASS 140 chain label
+PASS 141 pair timeout
+PASS 142 quoted recipient
+PASS 143 confirmed reply
+PASS 144 visible records
+PASS 145 bounded history
+PASS 146 turn edge
+PASS 147 task assignment
+PASS 148 task help
+PASS 149 map axes
+PASS 150 numeric export
+PASS 151 exit clear
+PASS 152 client to host authenticated
+PASS 153 direct envelope
+PASS 154 only Bob authenticates relayed Alice
+PASS 155 both legs deduplicate
+PASS 156 no unapproved peer or client authority
+PASS 157 reject reused destination and sender seats
+PASS 158 W to authenticated host
+PASS 159 host forwards only to bound seat
+PASS 160 Bob accepts
+PASS 161 recipient accepts once
+PASS 162 return receipt
+PASS 163 relay receipt
+PASS 164 one pending seat only
+PASS 165 timeout never claims success
+PASS 166 prior echoed nonce invalid on rejoin
+PASS 167 asset type bound to descriptor
+PASS 168 lost final asset ack without duplicate installation
+PASS 169 retransmission deadline
+PASS 170 image opt-in
+PASS 171 idempotent receipt
+PASS 172 out of order refused
+PASS 173 three chunks reconstruct verified PNG
+PASS 174 last ack retry no duplicate display
+PASS 175 canonical PCM chime transfer
+PASS 176 invalid hash
+PASS 177 synthetic audio length and consent
+PASS 178 red undo leaves blue
+PASS 179 redo RGB and invalid geometry
+PASS 180 white placeholder geometry
+PASS 181 one stream and last avatar
+PASS 182 host authenticates guest B
+PASS 183 destination ticket cannot target host
+PASS 184 B addresses C
+PASS 185 only C reads forwarded packet
+PASS 186 source seat verified
+PASS 187 duplicate and old connection dropped
+PASS 188 old media and message tickets invalid after rejoin
+PASS 189 counts only
+PASS 190 physical microphone filter
+PASS 191 system audio explicit hold only
+PASS 192 display label schema
+PASS 193 no markup, commands, multiline or oversized label
+PASS 194 buff ending audio automatic dependency
+PASS 195 board media requires three switches
+PASS 196 catalog lease host only
+PASS 197 bounded consent bits
+PASS 198 catalog withdrawal drops completion keys
+PASS 199 region gate V
+PASS 200 region gate P
+PASS 201 region gate I
+PASS 202 region gate N
+PASS 203 region gate J
+PASS 204 region gate D
+PASS 205 region gate Y
+PASS 206 region gate B
+PASS 207 region gate T
+PASS 208 region gate S
+PASS 209 session chat and global voice
+PASS 210 version hints host only
+PASS 211 global voice opt-in
+PASS 212 jitter startup with lost second frame
+PASS 213 drop old frames, discard stalled audio
+PASS 214 consented fastPeer peer restores bounded checkpoint
+PASS 215 no replay, denied or cross-area checkpoint
+PASS 216 S host-owned successor only
+PASS 217 reject gap and duplicate
+PASS 218 cursor repair and undo
+PASS 219 redo and white geometry
+PASS 220 late join state
+PASS 221 deleted picture cannot be resurrected by replay
+PASS 222 stamped board wire
+PASS 223 scope survives transport envelope
+PASS 224 speech reorder does not discard reliable traffic
+PASS 225 world generation isolation
+PASS 226 regional picture payload isolation
+PASS 227 directory default deny
+PASS 228 allowed static image and labels only
+PASS 229 typed resource delivery and descriptor binding
+PASS 230 reject path and protocol changes
+PASS 231 hard exclusion applies to real directory
+PASS 232 strategy offer bounds
+PASS 233 UGC root isolation
+PASS 234 exact source or evidenced cache
+PASS 235 bounded cyclic role dependencies
+PASS 236 five level maximum
+PASS 237 soft exclusion requires explicit request
+PASS 238 hard exclusion blocks manual request
+PASS 239 skill factory descriptor and slug
+PASS 240 unanimity requires every guest
+PASS 241 lease freshness and unique participants
+PASS 242 revocation
+PASS 243 no stale consent after rule change
+PASS 244 bounded timer request
+PASS 245 server status cannot be relayed by guest
+PASS 246 native team button target unique
+PASS 247 stable ID and timestamp
+PASS 248 no self request
+PASS 249 unknown timer disabled
+PASS 250 same history before / request / after
+PASS 251 avatar unaffected
+PASS 252 fade and reopen
+PASS 253 closed and wrong authority
+PASS 254 captain semantics
+PASS 255 per-ID single decision
+PASS 256 in flight remains locked
+PASS 257 native result updates in place
+PASS 258 timeout never revives
+PASS 259 original UI rejected
+PASS 260 identity mismatch invalidated
+PASS 261 travel recipient filter
+PASS 262 tpa projection, no action
+PASS 263 travel expiry
+PASS 264 tpahere projection
+PASS 265 bounded request history
+PASS 266 leave clears request history
+PASS 267 deny
+PASS 268 queue
+PASS 269 default deny
+PASS 270 excluded
+PASS 271 session/version
+PASS 272 hash
+PASS 273 cache/replay
+PASS 274 cancel
+PASS 275 128 kbps
+PASS 276 cycle bound
+PASS 277 no consent
+PASS 278 loopback
+PASS 279 always on
+PASS 280 mock only
+PASS 281 stop
+PASS 282 single chat stream and update pump
+PASS 283 native settings anchors and team focus
+PASS 284 Update merges real requests into history
+PASS 285 OnGUI -> DrawChat -> InlineText with fade
+PASS 286 recheck, claim and native click
+PLUGIN REFS netstandard@2.1.0.0 UnityEngine.CoreModule@0.0.0.0 Project.Scripts.Runtime@0.0.0.0 UnityEngine.PhysicsModule@0.0.0.0 UnityEngine.TextRenderingModule@0.0.0.0 UnityEngine.UIModule@0.0.0.0 Unity.TextMeshPro@0.0.0.0 UnityEngine.AudioModule@0.0.0.0 UnityEngine.UI@1.0.0.0 UnityEngine.IMGUIModule@0.0.0.0 Project.Data.Runtime@0.0.0.0 UnityEngine.ImageConversionModule@0.0.0.0 StandaloneFileBrowser@0.0.0.0 Project.Plugins@0.0.0.0 Unity.Netcode.Runtime@0.0.0.0 com.rlabrecque.steamworks.net@0.0.0.0
+PASS 287 no direct dependency on conflicted assemblies
+PASS 288 manifest and directed channel
+PASS 289 inline request build, no separate card
+PASS 290 no direct response or capture
+PASS 291 native HUD bindings
+PASS 292 plugin wired to native tool calls
+PASS 293 command field and team UI references
+PASS 294 native list and system font references
+PASS 295 no direct team mutation or RPC
+PASS 296 position setter only on pointer event data
+PASS 297 native input, room, roster and physics
+PASS 298 no direct vote, trade or area requests
+PASS 299 no direct author, document or message injection
+PASS 300 manifest
+PASS 301 entry lifecycle metadata
+PASS 302 no bundled refs
+000302120515110D010502 000202120515110D0105 00030212051D0502 00020212051D05
+PASS 303 AudioClip.SetData(float[],int)
+PASS 304 ten concrete publication factory types in target PE
+PASS 305 native consumer and static sound types
+PASS 306 exact woven room hook in game registry
+PASS 307 game checks participants after prefix before countdown
+PASS 308 native request clock and closure metadata
+REQUEST IL .ctor,Format,RecordRequestDiagnostic,get_NetworkDynamicRecord,TryGetValue,GetLocalRequestRoleKey,IsNullOrEmpty,CanExploreForRequest,get_MapHero,get_IsEnableControl,get_Instance,GetGlobalValue,set_text,Concat,set_interactable,RememberBattleAssistanceSession,Add,NetworkSyncMethod,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Inequality,op_Equality,<OnButtonClick>b__0,Exists,GetType,get_Name,get_Message,LogException,RefreshNetworkWaitHint,SetException,SetResult
+PASS 309 native request context, action gate and response
+OPTION CheckRoleBussy,get_Instance,ShowPopup,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,RequestJoinTeam,SetException,SetResult,CheckRoleInRoom,PlayerRequestItem,PlayerGiveItem,get_HasInstance,CreateInstance,Open,GetTarPlayerEntity,op_Inequality,.ctor,Add,NetworkSyncMethod,CanExecuteInteraction,Invoke
+PASS 310 real player option callbacks to trade and team
+AUTH HUDBuffElement.<UpdateBuffShow>d__6 .ctor,<UpdateBuffShow>b__0,GetIcon,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Equality,set_sprite,UpdateBuffLayerShow,SetException,SetResult
+AUTH HUDBuffElement.<UpdateBuffShow>d__7 .ctor,<UpdateBuffShow>b__0,GetIcon,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Equality,set_sprite,UpdateBuffLayerShow,SetException,SetResult
+AUTH UIItemManagementBuffElement.<UpdateBuffShow>d__8 .ctor,<UpdateBuffShow>b__0,GetIcon,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Equality,set_sprite,UpdateBuffLayerShow,SetException,SetResult
+AUTH NetworkTeamSystem.<RequestJoinTeam>d__17 BeginTeamTransitionSync,get_Instance,.ctor,Add,NetworkSyncMethod,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,Dispose,SetException,SetResult
+AUTH NetworkTradeSystem.<PlayerGiveItem>d__20 .ctor,CanTradeBetween,get_Instance,ShowPopup,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,<PlayerGiveItem>b__0,Open,SetException,SetResult
+AUTH NetworkTradeSystem.<PlayerRequestItem>d__10 .ctor,CanTradeBetween,get_Instance,ShowPopup,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,<PlayerRequestItem>b__0,Open,SetException,SetResult
+AUTH UINetVotePanel.<TrySyncVoteAsync>d__23 CanEditVote,get_CurrentConnectionLossVersion,ToArray,EnterPresentation,Enter,get_Count,SetInputWaiting,TryGetBattleRole,LogError,Capture,get_IsExpired,.ctor,Add,NetworkSyncMethod,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,<TrySyncVoteAsync>g__IsCurrent|23_0,get_CancellationToken,get_Token,op_Equality,Dispose,SetException,SetResult
+AUTH MOD_Entity_PlayerRole.<ActionElementOption>d__99 op_Equality,Capture,Enter,PrepareInteractionRoleData,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,get_BindNpc,op_Inequality,EnsureInteractionsReady,get_CurrentOwner,ThrowIfExpired,get_PlayerRole,GetTagOptions,GetPlayerInteractionOptions,GetNormalOptions,GetOnlyOneOption,get_Count,set_EnterWaitList,GetExploreOptionKey,AddTitlePlotSave,ActionRelationTouch,get_IsExitSee,OnTriggerBaseContent,get_Instance,OpenOptionOperationPanel,IsNullOrEmpty,.ctor,Add,UnitOccupancyBussy,OnActionOption,Dispose,SetException,SetResult
+STATIC UIDrawPanel.<SendCompletedStrokeToClientsAsync>d__489 get_IsInNetworkWorld,AutoNetworkSyncMarkFieldDirty,AutoNetworkSyncMarkCollectionDirty,InvokeServerAddStroke
+STATIC DrawMgr.<InvokeServerAddStroke>d__25 get_IsInNetworkWorld,TryAppendSubmittedStroke,NetworkSyncMethod
+STATIC DrawMgr.<ServerAddStroke>d__26 TryAppendSubmittedStroke,AutoNetworkSyncDetectCollectionChanges,get_PlayerIds,AutoNetworkSyncMarkFieldDirty,AutoNetworkSyncMarkCollectionDirty
+GAME COPY System.IO.Compression 4.0.0.0 SHA256 F31C334C5D796AEC324BBED4B7F0E7C2C8025375946674DE4AD307B5A2CBD11B
+GAME COPY System.Net.Http 4.0.0.0 SHA256 5AB011C533CBA2294FCA0D97314AFB5D2B0FB81C8E992E347894D797D5D73931
+GAME REQUIRES System.IO.Compression 4.2.0.0
+GAME REQUIRES System.Net.Http 4.2.0.0
+PASS 311 native draw public API
+PASS 312 game panel metadata
+PASS 313 picker metadata
+PASS 314 static byte[] signature
+PairBuild=true
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was chosen because it was primary and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.Net.Http" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was chosen because it was primary and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/Project.Plugins.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+  MoonLink -> <workspace>/clean13/MoonLink/bin/Pair/Release/netstandard2.1/MoonLink.dll
+
+Build succeeded.
+
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was chosen because it was primary and "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.IO.Compression, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.IO.Compression.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.IO.Compression, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/MemoryPack.Core.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Found conflicts between different versions of "System.Net.Http" that could not be resolved. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: There was a conflict between "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was chosen because it was primary and "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" was not. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on "System.Net.Http, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" [<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll]. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/sdk/packs/NETStandard.Library.Ref/2.1.0/ref/netstandard2.1/System.Net.Http.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     References which depend on or have been unified to "System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" []. [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Project file item includes which caused reference "<workspace>/restored-game/反编译源码_最新/Project.Plugins.dll". [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/Project.Plugins.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Data.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ES3.Generated.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.ModPatcher.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+<workspace>/sdk/sdk/8.0.408/Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             <workspace>/restored-game/反编译源码_最新/热更新目录/Project.Scripts.Runtime.dll [<workspace>/clean13/MoonLink/MoonLink.csproj]
+    2 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.11
+PASS 1 migration
+PASS 2 atomic roundtrip
+PASS 3 backup
+PASS 4 temporary
+PASS 5 local
+PASS 6 explicit save
+PASS 7 future version retained
+PASS 8 alias
+PASS 9 stack
+PASS 10 history
+PASS 11 PNG header
+PASS 12 pixel and byte limits
+PASS 13 PNG structural check
+PASS 14 local slot replace
+PASS 15 CRC/truncation/trailing bytes
+PASS 16 reject without replacement
+PASS 17 bounded slots
+PASS 18 channel
+PASS 19 room and hall
+PASS 20 notice and all
+PASS 21 focus guard
+PASS 22 clamp
+PASS 23 no automatic enumeration
+PASS 24 mock devices
+PASS 25 reset consent
+PASS 26 zoom maintains anchor
+PASS 27 center import
+PASS 28 aspect ratio
+PASS 29 right drag free
+PASS 30 image undo
+PASS 31 image redo
+PASS 32 cancel gesture
+PASS 33 home
+PASS 34 finite strokes
+PASS 35 segment split
+PASS 36 restore original stroke
+PASS 37 whole stroke leaves picture
+PASS 38 branch discards redo
+PASS 39 room cleanup clears undo
+PASS 40 host consent
+PASS 41 ordering owner and dedup
+PASS 42 version and size cap
+PASS 43 leave invalidates
+PASS 44 clipboard focus and permission
+PASS 45 PNG paste
+PASS 46 drop bounds contract
+PASS 47 native panel owns focus
+PASS 48 lost focus and QTE above board
+PASS 49 IME field busy capture
+PASS 50 E outside native scope
+PASS 51 network E limited to own deletion
+PASS 52 B selects game pen
+PASS 53 Space + left and middle
+PASS 54 paste and IME gate
+PASS 55 isolated draft A undo leaves B (simulation)
+PASS 56 simulation initial stroke
+PASS 57 simulation new room rejects stale room
+PASS 58 minimum interval 500ms
+PASS 59 maximum five
+PASS 60 expiration reopens slot
+PASS 61 room change
+PASS 62 no anonymous or roomless markers
+PASS 63 3-7 s range
+PASS 64 finite coordinates
+PASS 65 door marker
+PASS 66 identity change
+PASS 67 offscreen projection
+PASS 68 overlay and focus guards
+PASS 69 room and presence
+PASS 70 exclude duplicates and absent, limit four
+PASS 71 mock key registration
+PASS 72 no duplicate
+PASS 73 rebinding
+PASS 74 leave releases listener
+PASS 75 missing API
+PASS 76 original chime
+PASS 77 one second PCM
+PASS 78 duration size and rate
+PASS 79 reject stereo truncated trailing
+PASS 80 invalid audio preserves selected file
+PASS 81 network disabled
+PASS 82 profile roundtrip
+PASS 83 ordinary text
+PASS 84 IME conversion
+PASS 85 slash isolated
+PASS 86 empty name
+PASS 87 verb completion
+PASS 88 action completion
+PASS 89 argument completion
+PASS 90 ambiguous IDs
+PASS 91 no completion in body
+PASS 92 private failure msg
+PASS 93 private failure tell
+PASS 94 private failure t
+PASS 95 ID resolution
+PASS 96 malformed or stale
+PASS 97 only team UI
+PASS 98 addressed invite and join
+PASS 99 no ambiguous or trailing team action
+PASS 100 direction
+PASS 101 disabled operations
+PASS 102 monotonic TTL
+PASS 103 recipient and room
+PASS 104 cancel own
+PASS 105 throttle and duplicate
+PASS 106 one decision
+PASS 107 here direction
+PASS 108 reject
+PASS 109 expiry
+PASS 110 disconnect
+PASS 111 reserved slash after whitespace, exact Chinese prefix
+PASS 112 default deny and three grants
+PASS 113 official match and shared scope
+PASS 114 version and self
+PASS 115 intersection
+PASS 116 travel not granted
+PASS 117 target and authenticated identity
+PASS 118 room and generation
+PASS 119 size time and byte rate
+PASS 120 strict sequence and monotonic clock
+PASS 121 64 events per second
+PASS 122 closed epoch not reusable
+PASS 123 admitted travel request
+PASS 124 exit forgets request
+PASS 125 new scope here semantics
+PASS 126 local drop paths
+PASS 127 drop type and controls
+PASS 128 last portrait keyed by id
+PASS 129 no message before pair
+PASS 130 wrong connection and room
+PASS 131 challenge
+PASS 132 challenge echo
+PASS 133 mutual echo
+PASS 134 direct unicode
+PASS 135 third client and replay
+PASS 136 rate and text bounds
+PASS 137 frame limits
+PASS 138 finite pin
+PASS 139 task enum
+PASS 140 chain label
+PASS 141 pair timeout
+PASS 142 quoted recipient
+PASS 143 confirmed reply
+PASS 144 visible records
+PASS 145 bounded history
+PASS 146 turn edge
+PASS 147 task assignment
+PASS 148 task help
+PASS 149 map axes
+PASS 150 numeric export
+PASS 151 exit clear
+PASS 152 client to host authenticated
+PASS 153 direct envelope
+PASS 154 only Bob authenticates relayed Alice
+PASS 155 both legs deduplicate
+PASS 156 no unapproved peer or client authority
+PASS 157 reject reused destination and sender seats
+PASS 158 W to authenticated host
+PASS 159 host forwards only to bound seat
+PASS 160 Bob accepts
+PASS 161 recipient accepts once
+PASS 162 return receipt
+PASS 163 relay receipt
+PASS 164 one pending seat only
+PASS 165 timeout never claims success
+PASS 166 prior echoed nonce invalid on rejoin
+PASS 167 asset type bound to descriptor
+PASS 168 lost final asset ack without duplicate installation
+PASS 169 retransmission deadline
+PASS 170 image opt-in
+PASS 171 idempotent receipt
+PASS 172 out of order refused
+PASS 173 three chunks reconstruct verified PNG
+PASS 174 last ack retry no duplicate display
+PASS 175 canonical PCM chime transfer
+PASS 176 invalid hash
+PASS 177 synthetic audio length and consent
+PASS 178 red undo leaves blue
+PASS 179 redo RGB and invalid geometry
+PASS 180 white placeholder geometry
+PASS 181 one stream and last avatar
+PASS 182 host authenticates guest B
+PASS 183 destination ticket cannot target host
+PASS 184 B addresses C
+PASS 185 only C reads forwarded packet
+PASS 186 source seat verified
+PASS 187 duplicate and old connection dropped
+PASS 188 old media and message tickets invalid after rejoin
+PASS 189 counts only
+PASS 190 physical microphone filter
+PASS 191 system audio explicit hold only
+PASS 192 display label schema
+PASS 193 no markup, commands, multiline or oversized label
+PASS 194 buff ending audio automatic dependency
+PASS 195 board media requires three switches
+PASS 196 catalog lease host only
+PASS 197 bounded consent bits
+PASS 198 catalog withdrawal drops completion keys
+PASS 199 region gate V
+PASS 200 region gate P
+PASS 201 region gate I
+PASS 202 region gate N
+PASS 203 region gate J
+PASS 204 region gate D
+PASS 205 region gate Y
+PASS 206 region gate B
+PASS 207 region gate T
+PASS 208 region gate S
+PASS 209 session chat and global voice
+PASS 210 version hints host only
+PASS 211 global voice opt-in
+PASS 212 jitter startup with lost second frame
+PASS 213 drop old frames, discard stalled audio
+PASS 214 consented fastPeer peer restores bounded checkpoint
+PASS 215 no replay, denied or cross-area checkpoint
+PASS 216 S host-owned successor only
+PASS 217 reject gap and duplicate
+PASS 218 cursor repair and undo
+PASS 219 redo and white geometry
+PASS 220 late join state
+PASS 221 deleted picture cannot be resurrected by replay
+PASS 222 stamped board wire
+PASS 223 scope survives transport envelope
+PASS 224 speech reorder does not discard reliable traffic
+PASS 225 world generation isolation
+PASS 226 regional picture payload isolation
+PASS 227 directory default deny
+PASS 228 allowed static image and labels only
+PASS 229 typed resource delivery and descriptor binding
+PASS 230 reject path and protocol changes
+PASS 231 hard exclusion applies to real directory
+PASS 232 strategy offer bounds
+PASS 233 UGC root isolation
+PASS 234 exact source or evidenced cache
+PASS 235 bounded cyclic role dependencies
+PASS 236 five level maximum
+PASS 237 soft exclusion requires explicit request
+PASS 238 hard exclusion blocks manual request
+PASS 239 skill factory descriptor and slug
+PASS 240 unanimity requires every guest
+PASS 241 lease freshness and unique participants
+PASS 242 revocation
+PASS 243 no stale consent after rule change
+PASS 244 bounded timer request
+PASS 245 server status cannot be relayed by guest
+PASS 246 native team button target unique
+PASS 247 stable ID and timestamp
+PASS 248 no self request
+PASS 249 unknown timer disabled
+PASS 250 same history before / request / after
+PASS 251 avatar unaffected
+PASS 252 fade and reopen
+PASS 253 closed and wrong authority
+PASS 254 captain semantics
+PASS 255 per-ID single decision
+PASS 256 in flight remains locked
+PASS 257 native result updates in place
+PASS 258 timeout never revives
+PASS 259 original UI rejected
+PASS 260 identity mismatch invalidated
+PASS 261 travel recipient filter
+PASS 262 tpa projection, no action
+PASS 263 travel expiry
+PASS 264 tpahere projection
+PASS 265 bounded request history
+PASS 266 leave clears request history
+PASS 267 deny
+PASS 268 queue
+PASS 269 default deny
+PASS 270 excluded
+PASS 271 session/version
+PASS 272 hash
+PASS 273 cache/replay
+PASS 274 cancel
+PASS 275 128 kbps
+PASS 276 cycle bound
+PASS 277 no consent
+PASS 278 loopback
+PASS 279 always on
+PASS 280 mock only
+PASS 281 stop
+PASS 282 single chat stream and update pump
+PASS 283 native settings anchors and team focus
+PASS 284 real factories and display fallback
+PASS 285 private seat binding and receipt lifecycle
+PASS 286 factory descriptor, cache and mask guard
+PASS 287 native unguided options, participant gates and invitation response
+PASS 288 checkpoint and board media consent in runtime
+PASS 289 catalog lease, labels and cache cleanup
+PASS 290 input source consent at UI and runtime
+PASS 291 compiled UGC field reads for skill, audio, emoji and labels
+PASS 292 native item / trait UI and opted-in playback
+PASS 293 seat binding in native callback
+PASS 294 native animation frame consumption
+PASS 295 host hook and cleanup
+PASS 296 entry pump to room journal, assets and microphone
+PASS 297 runtime routing / audio / board bindings
+PASS 298 Update merges real requests into history
+PASS 299 OnGUI -> DrawChat -> InlineText with fade
+PASS 300 recheck, claim and native click
+PLUGIN REFS netstandard@2.1.0.0 UnityEngine.CoreModule@0.0.0.0 Project.Scripts.Runtime@0.0.0.0 UnityEngine.PhysicsModule@0.0.0.0 UnityEngine.TextRenderingModule@0.0.0.0 UnityEngine.UIModule@0.0.0.0 Unity.TextMeshPro@0.0.0.0 UnityEngine.AudioModule@0.0.0.0 UnityEngine.UI@1.0.0.0 Project.Data.Runtime@0.0.0.0 UnityEngine.IMGUIModule@0.0.0.0 UnityEngine.ImageConversionModule@0.0.0.0 StandaloneFileBrowser@0.0.0.0 Project.Plugins@0.0.0.0 com.rlabrecque.steamworks.net@0.0.0.0 Unity.Netcode.Runtime@0.0.0.0
+PASS 301 no direct dependency on conflicted assemblies
+PASS 302 manifest and directed channel
+PASS 303 inline request build, no separate card
+PASS 304 no direct response or capture
+PASS 305 native HUD bindings
+PASS 306 plugin wired to native tool calls
+PASS 307 command field and team UI references
+PASS 308 native list and system font references
+PASS 309 no direct team mutation or RPC
+PASS 310 position setter only on pointer event data
+PASS 311 native input, room, roster and physics
+PASS 312 no direct vote, trade or area requests
+PASS 313 no direct author, document or message injection
+PASS 314 manifest
+PASS 315 entry lifecycle metadata
+PASS 316 no bundled refs
+000302120515110D010502 000202120515110D0105 00030212051D0502 00020212051D05
+PASS 317 AudioClip.SetData(float[],int)
+PASS 318 ten concrete publication factory types in target PE
+PASS 319 native consumer and static sound types
+PASS 320 exact woven room hook in game registry
+PASS 321 game checks participants after prefix before countdown
+PASS 322 native request clock and closure metadata
+REQUEST IL .ctor,Format,RecordRequestDiagnostic,get_NetworkDynamicRecord,TryGetValue,GetLocalRequestRoleKey,IsNullOrEmpty,CanExploreForRequest,get_MapHero,get_IsEnableControl,get_Instance,GetGlobalValue,set_text,Concat,set_interactable,RememberBattleAssistanceSession,Add,NetworkSyncMethod,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Inequality,op_Equality,<OnButtonClick>b__0,Exists,GetType,get_Name,get_Message,LogException,RefreshNetworkWaitHint,SetException,SetResult
+PASS 323 native request context, action gate and response
+OPTION CheckRoleBussy,get_Instance,ShowPopup,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,RequestJoinTeam,SetException,SetResult,CheckRoleInRoom,PlayerRequestItem,PlayerGiveItem,get_HasInstance,CreateInstance,Open,GetTarPlayerEntity,op_Inequality,.ctor,Add,NetworkSyncMethod,CanExecuteInteraction,Invoke
+PASS 324 real player option callbacks to trade and team
+AUTH HUDBuffElement.<UpdateBuffShow>d__6 .ctor,<UpdateBuffShow>b__0,GetIcon,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Equality,set_sprite,UpdateBuffLayerShow,SetException,SetResult
+AUTH HUDBuffElement.<UpdateBuffShow>d__7 .ctor,<UpdateBuffShow>b__0,GetIcon,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Equality,set_sprite,UpdateBuffLayerShow,SetException,SetResult
+AUTH UIItemManagementBuffElement.<UpdateBuffShow>d__8 .ctor,<UpdateBuffShow>b__0,GetIcon,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,op_Equality,set_sprite,UpdateBuffLayerShow,SetException,SetResult
+AUTH NetworkTeamSystem.<RequestJoinTeam>d__17 BeginTeamTransitionSync,get_Instance,.ctor,Add,NetworkSyncMethod,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,Dispose,SetException,SetResult
+AUTH NetworkTradeSystem.<PlayerGiveItem>d__20 .ctor,CanTradeBetween,get_Instance,ShowPopup,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,<PlayerGiveItem>b__0,Open,SetException,SetResult
+AUTH NetworkTradeSystem.<PlayerRequestItem>d__10 .ctor,CanTradeBetween,get_Instance,ShowPopup,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,<PlayerRequestItem>b__0,Open,SetException,SetResult
+AUTH UINetVotePanel.<TrySyncVoteAsync>d__23 CanEditVote,get_CurrentConnectionLossVersion,ToArray,EnterPresentation,Enter,get_Count,SetInputWaiting,TryGetBattleRole,LogError,Capture,get_IsExpired,.ctor,Add,NetworkSyncMethod,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,<TrySyncVoteAsync>g__IsCurrent|23_0,get_CancellationToken,get_Token,op_Equality,Dispose,SetException,SetResult
+AUTH MOD_Entity_PlayerRole.<ActionElementOption>d__99 op_Equality,Capture,Enter,PrepareInteractionRoleData,GetAwaiter,get_IsCompleted,AwaitUnsafeOnCompleted,GetResult,get_BindNpc,op_Inequality,EnsureInteractionsReady,get_CurrentOwner,ThrowIfExpired,get_PlayerRole,GetTagOptions,GetPlayerInteractionOptions,GetNormalOptions,GetOnlyOneOption,get_Count,set_EnterWaitList,GetExploreOptionKey,AddTitlePlotSave,ActionRelationTouch,get_IsExitSee,OnTriggerBaseContent,get_Instance,OpenOptionOperationPanel,IsNullOrEmpty,.ctor,Add,UnitOccupancyBussy,OnActionOption,Dispose,SetException,SetResult
+STATIC UIDrawPanel.<SendCompletedStrokeToClientsAsync>d__489 get_IsInNetworkWorld,AutoNetworkSyncMarkFieldDirty,AutoNetworkSyncMarkCollectionDirty,InvokeServerAddStroke
+STATIC DrawMgr.<InvokeServerAddStroke>d__25 get_IsInNetworkWorld,TryAppendSubmittedStroke,NetworkSyncMethod
+STATIC DrawMgr.<ServerAddStroke>d__26 TryAppendSubmittedStroke,AutoNetworkSyncDetectCollectionChanges,get_PlayerIds,AutoNetworkSyncMarkFieldDirty,AutoNetworkSyncMarkCollectionDirty
+GAME COPY System.IO.Compression 4.0.0.0 SHA256 F31C334C5D796AEC324BBED4B7F0E7C2C8025375946674DE4AD307B5A2CBD11B
+GAME COPY System.Net.Http 4.0.0.0 SHA256 5AB011C533CBA2294FCA0D97314AFB5D2B0FB81C8E992E347894D797D5D73931
+GAME REQUIRES System.IO.Compression 4.2.0.0
+GAME REQUIRES System.Net.Http 4.2.0.0
+PASS 325 native draw public API
+PASS 326 game panel metadata
+PASS 327 picker metadata
+PASS 328 static byte[] signature
+  Determining projects to restore...
+  Restored <workspace>/clean13/MoonLink/CheckCanvas/CheckCanvas.csproj (in 70 ms).
+  CheckCanvas -> <workspace>/clean13/MoonLink/CheckCanvas/bin/Release/netstandard2.1/CheckCanvas.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.00
